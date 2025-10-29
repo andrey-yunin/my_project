@@ -3,8 +3,11 @@
 def greet(name ):
     print(f"Hello, {name}!")
 
-greet("World")
-greet("Git")
+user_name = input("What is your name? ")
+greet(user_name)
+
+
+
 
 
 
