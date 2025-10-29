@@ -1,2 +1,11 @@
 # main.py
-print("Hello, Git!")
+
+def greet(name ):
+    print(f"Hello, {name}!")
+
+greet("World")
+greet("Git")
+
+
+
+
